@@ -1,0 +1,24 @@
+# Rutgers Cyber Range
+
+Welcome to the Rutgers Cyber Range repository! This repository contains resources and materials related to the Rutgers Cyber Range, a cyber security training platform.
+
+To get started with the Rutgers Cyber Range, follow the steps below:
+
+## Clone the repository:
+```
+git clone https://github.com/kwxk/Rutgers_Cyber_Range.git
+```
+
+
+## Contributing
+
+We welcome contributions to the Rutgers Cyber Range repository! If you would like to contribute, please follow these guidelines:
+
+-   Fork the repository and make your changes in a feature branch.
+-   Test your changes thoroughly before submitting a pull request.
+-   Follow the repository's code style and conventions.
+-   Write clear and concise commit messages.
+
+## Support
+
+If you encounter any issues with the Rutgers Cyber Range or have questions about using it, please open an issue in the repository. We will do our best to address your concerns as soon as possible.
