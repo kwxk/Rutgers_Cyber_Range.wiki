@@ -6,8 +6,6 @@ This script is written to work on Red Hat-based Linux distributions such as Cent
 
 If you are using a different type of Linux distribution, the package manager and repository structure may be different, so you may need to modify the script accordingly.
 
-For example, Debian-based distributions such as Ubuntu use the apt package manager and a different repository structure. To install Python and ansible on a Debian-based distribution, you could use a script similar to the following:
-
 ## Clone the repository:
 ```
 git clone https://github.com/kwxk/Rutgers_Cyber_Range.git
